@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: petclinic
-        image: 450444046629.dkr.ecr.ap-northeast-3.amazonaws.com/user12-petclinic:v8
+        image: 450444046629.dkr.ecr.ap-northeast-3.amazonaws.com/user12-petclinic:v9
         imagePullPolicy: Always
         ports:
         - containerPort: 8080
